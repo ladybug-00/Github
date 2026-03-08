@@ -1,0 +1,13 @@
+-source/version control
+      -change-what,who,when
+      -svn, tfs, git
+ git
+    -install
+    -user cmd or terminal or powershell or git bash to execute git commands
+    -git init- we initialized a folder as git repository
+    -git config-who part
+         -git config user.email
+         -git config user.name
+    -anyy change(file add, delete, content change) in that folder (git repo)
+          -git add--all: staging changes for commit
+          git commit -m "short which describes the change"
