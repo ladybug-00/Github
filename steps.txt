@@ -10,4 +10,8 @@
          -git config user.name
     -anyy change(file add, delete, content change) in that folder (git repo)
           -git add--all: staging changes for commit
-          git commit -m "short which describes the change"
+          -git commit -m "short which describes the change"
+class work
+-Add files fwu.txt to the repo and stage and commit the changes
+-Add another image file fwu.png to the repo and commit
+-commit both files individually in the same repo, add new folder "my C lab", add all c programs that you have so far in this folder."
